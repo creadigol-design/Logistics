@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>document.documentElement.classList.add('js');</script>
+<title>NCN Express Parcels — High-Velocity Freight, Rooted in North Wales</title>
+<meta name="description" content="Tech-forward 3PL and freight forwarding along the A55 corridor and across the Irish Sea. Real-time tracking, smart distribution and frictionless cross-border transit from Bangor, North Wales." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/styles.css" />
+<link rel="stylesheet" href="assets/components.css" />
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header on-dark">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="NCN Express Parcels home">
+      <svg class="brand-mark" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+        <rect width="34" height="34" rx="9" fill="#2C66FF" />
+        <rect x="9" y="8" width="2.8" height="18" rx="1.4" fill="#fff" /><rect x="22.2" y="8" width="2.8" height="18" rx="1.4" fill="#fff" /><circle cx="14.3" cy="13.4" r="0.95" fill="#fff" /><circle cx="19.7" cy="20.6" r="0.95" fill="#fff" /><circle cx="17" cy="17" r="2.5" fill="#fff" /><path d="M18.05 15.9 A1.45 1.45 0 1 0 18.05 18.1" fill="none" stroke="#2C66FF" stroke-width="0.85" stroke-linecap="round" />
+        
+      </svg>
+      <span>NCN<sub>Express Parcels · Bangor</sub></span>
+    </a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html" class="active" data-i18n="nav.home">Home</a>
+      <a href="services.html" data-i18n="nav.services">Services</a>
+      <a href="about.html" data-i18n="nav.about">About</a>
+      <a href="portal.html" data-i18n="nav.portal">Client Portal</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang" role="group" aria-label="Language">
+        <button data-lang="en" class="on">EN</button>
+        <button data-lang="cy">CY</button>
+      </div>
+      <a href="portal.html" class="btn btn-primary" data-i18n="cta.login">Sign in</a>
+      <button class="menu-toggle" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="corridor" aria-hidden="true">
+    <svg viewBox="270 120 460 420" preserveAspectRatio="xMidYMid meet">
+      <!-- the 'N' destination route (NCN) -->
+      <path class="route" d="M300 470 V150 L700 470 V150" style="stroke-width: 1.5px" />
+      <path class="route-lit" d="M300 470 V150 L700 470 V150" />
+      <g>
+        <circle class="node" cx="300" cy="470" r="6" /><circle class="node-core" cx="300" cy="470" r="2.6" />
+        <circle class="node" cx="300" cy="150" r="8" /><circle class="node-core" cx="300" cy="150" r="3.4" />
+        <circle class="node" cx="700" cy="470" r="6" /><circle class="node-core" cx="700" cy="470" r="2.6" />
+        <circle class="node" cx="700" cy="150" r="8" /><circle class="node-core" cx="700" cy="150" r="3.4" />
+      </g>
+      <circle class="pulse" r="5">
+        <animateMotion dur="6s" repeatCount="indefinite" path="M300 470 V150 L700 470 V150" />
+      </circle>
+    </svg>
+  </div>
+
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow reveal" data-i18n="hero.eyebrow">Bangor · Holyhead Gateway · A55 Corridor</p>
+        <h1 class="h-xl reveal" data-d="1">
+          <span class="accent" data-i18n="hero.h1a">High-Velocity Logistics.</span>
+        </h1>
+        <p class="h1b reveal" data-d="1" data-i18n="hero.h1b">Rooted in North Wales, connected globally.</p>
+        <p class="lede mt reveal" data-d="2" data-i18n="hero.sub">Streamlining supply chains along the A55 corridor and across the Irish Sea — real-time visibility, smart asset distribution and cross-border freight forwarding engineered for modern enterprises.</p>
+        <div class="hero-cta reveal" data-d="3">
+          <a href="services.html" class="btn btn-ghost btn-lg" data-i18n="cta.explore">Explore services</a>
+        </div>
+      </div>
+
+      <!-- WIDGET -->
+      <div class="widget reveal" data-d="2" id="widget">
+        <div class="widget-tabs" data-tabs>
+          <button data-tab="track" class="on">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7" stroke-linecap="round"/><path d="M21 21l-4-4" stroke-linecap="round"/></svg>
+            <span data-i18n="widget.track">Track Consignment</span>
+          </button>
+          <button data-tab="rate">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h10" stroke-linecap="round"/></svg>
+            <span data-i18n="widget.rate">Request Instant Rate</span>
+          </button>
+        </div>
+        <div class="widget-body">
+          <!-- TRACK PANEL -->
+          <div data-panel="track" class="on">
+            <form data-track-form>
+              <div class="field">
+                <label data-i18n="widget.track">Tracking ID</label>
+                <input type="text" placeholder="Enter your 12-digit alphanumeric tracking ID…" data-i18n-ph="widget.trackph" autocomplete="off" />
+              </div>
+              <button type="submit" class="btn btn-primary"><span data-i18n="widget.trackbtn">Track Shipment</span> <span class="arr">→</span></button>
+            </form>
+            <div class="sample-row">
+              <span data-i18n="widget.try">Try a sample:</span>
+              <button class="sample-chip" data-sample-id="NCN7K42XQ9PD">NCN7K42XQ9PD</button>
+              <button class="sample-chip" data-sample-id="NCN3F88MN1KT">NCN3F88MN1KT</button>
+            </div>
+            <div data-track-result aria-live="polite"></div>
+          </div>
+          <!-- RATE PANEL -->
+          <div data-panel="rate">
+            <form data-quote-form>
+              <div class="field-row">
+                <div class="field"><label data-i18n="widget.origin">Origin postcode</label><input name="origin" placeholder="LL57" required /></div>
+                <div class="field"><label data-i18n="widget.dest">Destination postcode</label><input name="dest" placeholder="M1" required /></div>
+              </div>
+              <div class="field-row">
+                <div class="field"><label data-i18n="widget.pallets">Pallet count</label><input name="pallets" type="number" min="1" value="2" required /></div>
+                <div class="field"><label data-i18n="widget.weight">Weight (kg)</label><input name="weight" type="number" min="0" value="650" required /></div>
+              </div>
+              <button type="submit" class="btn btn-primary"><span data-i18n="widget.ratebtn">Calculate Instant Estimate</span> <span class="arr">→</span></button>
+            </form>
+            <div data-quote-result aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- stats band -->
+    <div class="hero-meta reveal" data-d="4">
+      <div><div class="stat-num">2hr</div><div class="stat-lab" data-i18n="net.s1">Holyhead → Manchester turn</div></div>
+      <div><div class="stat-num">99.7%</div><div class="stat-lab" data-i18n="net.s2">Visibility uptime</div></div>
+      <div><div class="stat-num">24/7</div><div class="stat-lab">Bilingual routing desk</div></div>
+    </div>
+
+    <!-- trust bar -->
+    <div class="trust reveal mt-l" data-d="2">
+      <span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z" stroke-linejoin="round"/></svg> <span data-i18n="trust.bi">Proudly Bilingual · Yn Falch o Fod yn Ddwyieithog</span></span>
+      <span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg> RHA Member</span>
+      <span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg> BIFA Certified</span>
+      <span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3" stroke-linecap="round"/></svg> <span data-i18n="trust.gdpr">UK GDPR Sovereign Data Hub</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ADVANTAGE ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="head-block reveal">
+      <p class="eyebrow" data-i18n="adv.eyebrow">The NCN Advantage</p>
+      <h2 class="h-lg mt-s" data-i18n="adv.h2">Why leading shippers choose NCN Express Parcels</h2>
+    </div>
+    <div class="grid cols-3 mt-l">
+      <div class="card reveal" data-d="1">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l9-13 9 13" stroke-linejoin="round"/><path d="M3 17h18M7 17v4M17 17v4" stroke-linecap="round"/></svg></div>
+        <h3 class="h-sm" data-i18n="adv.1t">The Holyhead Gateway</h3>
+        <p data-i18n="adv.1b">Strategically situated in Bangor to manage fluid UK–Ireland freight corridors with zero-friction customs coordination.</p>
+      </div>
+      <div class="card reveal" data-d="2">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h13l-3-3M3 12l3 3M16 12h5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3 class="h-sm" data-i18n="adv.2t">A55 Express Arterial Fleet</h3>
+        <p data-i18n="adv.2b">Direct, rapid access to the UK's industrial networks — connecting North Wales straight to Manchester, Liverpool and nationwide hubs.</p>
+      </div>
+      <div class="card reveal" data-d="3">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3 class="h-sm" data-i18n="adv.3t">100% Digital Transparency</h3>
+        <p data-i18n="adv.3b">Say goodbye to black-box shipping. Every mile, pallet and transit milestone is pushed live to your dedicated customer dashboard.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NETWORK BAND ============ -->
+<section class="section dark">
+  <div class="wrap">
+    <div class="net-grid">
+      <div>
+        <p class="eyebrow reveal" data-i18n="net.eyebrow">The live network</p>
+        <h2 class="h-lg mt-s reveal" data-d="1" data-i18n="net.h2">One corridor. Total visibility.</h2>
+        <p class="lede mt reveal" data-d="2" data-i18n="net.sub">From the Holyhead quayside to the UK's industrial heartland — mapped, measured and monitored from our digital command centre in Bangor.</p>
+        <div class="net-stats reveal" data-d="3">
+          <div><div class="stat-num">2hr 04</div><div class="stat-lab" data-i18n="net.s1">Holyhead → Manchester turn</div></div>
+          <div><div class="stat-num">99.7%</div><div class="stat-lab" data-i18n="net.s2">Tracking visibility uptime</div></div>
+          <div><div class="stat-num">3</div><div class="stat-lab" data-i18n="net.s3">Live cross-border lanes</div></div>
+          <div><div class="stat-num">42 min</div><div class="stat-lab" data-i18n="net.s4">Avg. customs clearance</div></div>
+        </div>
+      </div>
+      <div class="net-map reveal" data-d="2" aria-label="Abstract diagram of the North Wales freight corridor">
+        <svg viewBox="0 0 400 340" preserveAspectRatio="xMidYMid meet">
+          <path class="mline-d" d="M60 250 C 120 150, 180 110, 230 90" />
+          <path class="mline" d="M60 250 H150 L200 200 H300" />
+          <path class="mline" d="M200 200 V120 H300" />
+          <path class="mline-d" d="M300 200 L350 250" />
+          <!-- labels -->
+          <circle class="mnode-hub" cx="150" cy="250" r="8" />
+          <text class="mlabel" x="150" y="275" text-anchor="middle">BANGOR HQ</text>
+          <circle class="mnode" cx="60" cy="250" r="5" />
+          <text class="mlabel" x="60" y="240" text-anchor="middle">HOLYHEAD</text>
+          <circle class="mnode" cx="300" cy="200" r="5" />
+          <text class="mlabel" x="316" y="204">CHESTER</text>
+          <circle class="mnode" cx="300" cy="120" r="5" />
+          <text class="mlabel" x="316" y="124">MANCHESTER</text>
+          <circle class="mnode" cx="350" cy="250" r="4" />
+          <text class="mlabel" x="350" y="270" text-anchor="middle">LIVERPOOL</text>
+          <circle class="mnode" cx="230" cy="90" r="4" />
+          <text class="mlabel" x="230" y="80" text-anchor="middle">DUBLIN</text>
+          <circle class="mpulse" cx="200" cy="200" r="4">
+            <animate attributeName="cx" values="150;200;300" dur="4s" repeatCount="indefinite" />
+            <animate attributeName="cy" values="250;200;200" dur="4s" repeatCount="indefinite" />
+            <animate attributeName="opacity" values="0;1;0" dur="4s" repeatCount="indefinite" />
+          </circle>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES PREVIEW ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="flex between items-end wrap-gap reveal">
+      <div class="head-block">
+        <p class="eyebrow" data-i18n="sv.eyebrow">Services Portfolio</p>
+        <h2 class="h-lg mt-s" data-i18n="sv.h2">End-to-end supply-chain capability</h2>
+      </div>
+      <a href="services.html" class="link-arrow" data-i18n="cta.allservices">All services <span class="arr">→</span></a>
+    </div>
+    <div class="grid cols-3 mt-l">
+      <a class="card reveal" data-d="1" href="services.html#ftl">
+        <div class="svc-num mono">01</div>
+        <h3 class="h-sm mt-s" data-i18n="sv.1t">Full & Less-Than Truckload</h3>
+        <p class="mt-s" data-i18n="sv.1b">Reliable UK & European distribution networks, backed by real-time telematics.</p>
+      </a>
+      <a class="card reveal" data-d="2" href="services.html#irish-sea">
+        <div class="svc-num mono">02</div>
+        <h3 class="h-sm mt-s" data-i18n="sv.2t">Irish Sea Freight & Customs</h3>
+        <p class="mt-s" data-i18n="sv.2b">Frictionless cross-border lanes via Holyhead with an in-house customs desk.</p>
+      </a>
+      <a class="card reveal" data-d="3" href="services.html#3pl">
+        <div class="svc-num mono">03</div>
+        <h3 class="h-sm mt-s" data-i18n="sv.3t">3PL & Modern Warehousing</h3>
+        <p class="mt-s" data-i18n="sv.3b">Just-in-time inventory with API-driven tracking and multi-modal routing.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PORTAL TEASER ============ -->
+<section class="section dark">
+  <div class="wrap">
+    <div class="net-grid">
+      <div>
+        <p class="eyebrow reveal" data-i18n="pt.eyebrow">The command centre</p>
+        <h2 class="h-lg mt-s reveal" data-d="1" data-i18n="pt.h2">Your supply chain, in a single view</h2>
+        <p class="lede mt reveal" data-d="2" data-i18n="pt.sub">Manage shipments, request audit trails, download custom manifests and track active delivery vehicles on a live geographical map interface.</p>
+        <div class="hero-cta reveal" data-d="3">
+          <a href="portal.html" class="btn btn-light btn-lg"><span data-i18n="cta.openportal">Open the portal</span> <span class="arr">→</span></a>
+        </div>
+      </div>
+      <!-- mini dashboard -->
+      <div class="dash reveal" data-d="2" aria-label="Client portal dashboard preview">
+        <div class="dash-top">
+          <div class="dots"><i></i><i></i><i></i></div>
+          <div class="dash-tag mono">NCN · Command Centre</div>
+        </div>
+        <div class="dash-main" style="border-right:none">
+          <div class="dash-kpis">
+            <div class="kpi"><div class="k-num">18</div><div class="k-lab">Active loads</div></div>
+            <div class="kpi"><div class="k-num">4</div><div class="k-lab">At customs</div></div>
+            <div class="kpi"><div class="k-num">99.7%</div><div class="k-lab">On-time</div></div>
+          </div>
+          <div class="dash-h">Live consignments</div>
+          <div class="ship-row">
+            <span class="s-id">NCN7K42XQ9PD</span>
+            <span class="s-rt">Dublin → Manchester<span>FTL · curtain-sider</span></span>
+            <span class="s-status live"><span class="dot go"></span>In transit</span>
+          </div>
+          <div class="ship-row">
+            <span class="s-id">NCN3F88MN1KT</span>
+            <span class="s-rt">Bangor → Liverpool<span>LTL · 4 pallets</span></span>
+            <span class="s-status wait"><span class="dot sig"></span>Scheduled</span>
+          </div>
+          <div class="ship-row">
+            <span class="s-id">NCN9B17ZR4LP</span>
+            <span class="s-rt">Holyhead → Birmingham<span>FTL · cleared</span></span>
+            <span class="s-status done"><span class="dot ok"></span>Delivered</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS ============ -->
+<section class="section-sm tint">
+  <div class="wrap">
+    <div class="certs">
+      <div class="cert reveal" data-d="1"><div class="c-mark">Dwyieithog</div><div class="c-sub">Bilingual EN / CY</div></div>
+      <div class="cert reveal" data-d="2"><div class="c-mark">RHA</div><div class="c-sub">Road Haulage Assoc.</div></div>
+      <div class="cert reveal" data-d="3"><div class="c-mark">BIFA</div><div class="c-sub">Freight Forwarding</div></div>
+      <div class="cert reveal" data-d="4"><div class="c-mark">UK GDPR</div><div class="c-sub">Sovereign Data Hub</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="card reveal dark" style="background:var(--ink);color:#fff;border:none;padding:clamp(36px,6vw,72px);text-align:center;border-radius:var(--r-xl)">
+      <h2 class="h-lg" style="color:#fff;max-width:20ch;margin-inline:auto" data-i18n="end.h2">Let's optimise your supply-chain architecture</h2>
+      <p class="lede mt" style="color:var(--on-dark-soft);margin-inline:auto;text-align:center" data-i18n="end.sub">Speak with a routing engineer at our regional office in Bangor. Available 24/7, bilingual.</p>
+      <div class="hero-cta" style="justify-content:center;margin-top:30px">
+        <a href="contact.html" class="btn btn-primary btn-lg"><span data-i18n="cta.talk">Talk to us</span> <span class="arr">→</span></a>
+        <a href="#widget" class="btn btn-ghost btn-lg" data-rate-cta data-i18n="cta.getquote">Get a tailored quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html" style="color:#fff">
+          <svg class="brand-mark" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+            <rect width="34" height="34" rx="9" fill="#2C66FF" />
+            <rect x="9" y="8" width="2.8" height="18" rx="1.4" fill="#fff" /><rect x="22.2" y="8" width="2.8" height="18" rx="1.4" fill="#fff" /><circle cx="14.3" cy="13.4" r="0.95" fill="#fff" /><circle cx="19.7" cy="20.6" r="0.95" fill="#fff" /><circle cx="17" cy="17" r="2.5" fill="#fff" /><path d="M18.05 15.9 A1.45 1.45 0 1 0 18.05 18.1" fill="none" stroke="#2C66FF" stroke-width="0.85" stroke-linecap="round" />
+            
+          </svg>
+          <span>NCN<sub>Express Parcels · Bangor</sub></span>
+        </a>
+        <p data-i18n="foot.tag">High-velocity logistics rooted in North Wales — connecting the A55 corridor and Irish Sea to the world economy.</p>
+      </div>
+      <div>
+        <h4 data-i18n="foot.company">Company</h4>
+        <a href="about.html" data-i18n="nav.about">About</a>
+        <a href="services.html" data-i18n="nav.services">Services</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div>
+        <h4 data-i18n="foot.platform">Platform</h4>
+        <a href="portal.html" data-i18n="nav.portal">Client Portal</a>
+        <a href="index.html#widget" data-i18n="cta.track">Track a shipment</a>
+        <a href="index.html#widget" data-i18n="cta.quote">Get a quote</a>
+      </div>
+      <div>
+        <h4 data-i18n="foot.contact">Contact</h4>
+        <a href="mailto:deliveries@ncnexpress.com">deliveries@ncnexpress.com</a>
+        <a href="tel:+441248000000">+44 (0) 1248 XXX XXX</a>
+        <a href="contact.html">Bangor, Gwynedd, LL57</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 NCN Express Parcels Limited. <span data-i18n="foot.rights">All rights reserved.</span></span>
+      <span data-i18n="foot.lang">Proudly bilingual · Yn falch o fod yn ddwyieithog</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

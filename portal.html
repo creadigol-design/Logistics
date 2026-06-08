@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>document.documentElement.classList.add('js');</script>
+<title>Client Portal — NCN Command Centre</title>
+<meta name="description" content="The NCN Express Parcels Command Centre — manage shipments, request audit trails, download manifests and track active vehicles on a live map." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/styles.css" />
+<link rel="stylesheet" href="assets/components.css" />
+</head>
+<body>
+
+<header class="site-header on-dark">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="NCN Express Parcels home">
+      <svg class="brand-mark" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+        <rect width="34" height="34" rx="9" fill="#2C66FF" />
+        <rect x="9" y="8" width="2.8" height="18" rx="1.4" fill="#fff" /><rect x="22.2" y="8" width="2.8" height="18" rx="1.4" fill="#fff" /><circle cx="14.3" cy="13.4" r="0.95" fill="#fff" /><circle cx="19.7" cy="20.6" r="0.95" fill="#fff" /><circle cx="17" cy="17" r="2.5" fill="#fff" /><path d="M18.05 15.9 A1.45 1.45 0 1 0 18.05 18.1" fill="none" stroke="#2C66FF" stroke-width="0.85" stroke-linecap="round" />
+        
+      </svg>
+      <span>NCN<sub>Express Parcels · Bangor</sub></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="services.html" data-i18n="nav.services">Services</a>
+      <a href="about.html" data-i18n="nav.about">About</a>
+      <a href="portal.html" class="active" data-i18n="nav.portal">Client Portal</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang" role="group" aria-label="Language">
+        <button data-lang="en" class="on">EN</button>
+        <button data-lang="cy">CY</button>
+      </div>
+      <a href="#login" class="btn btn-primary" data-i18n="cta.login">Sign in</a>
+      <button class="menu-toggle" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ PORTAL HERO + LOGIN ============ -->
+<section class="page-hero" style="padding-bottom:clamp(56px,8vw,104px)">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <p class="crumbs"><a href="index.html" data-i18n="nav.home">Home</a> / <span data-i18n="nav.portal">Client Portal</span></p>
+        <p class="eyebrow" data-i18n="po.eyebrow">The command centre</p>
+        <h1 class="h-xl mt-s" data-i18n="po.h1">Welcome to the NCN Command Centre</h1>
+        <p class="lede mt" data-i18n="pt.sub">Manage shipments, request audit trails, download custom manifests and track active delivery vehicles on a live geographical map interface.</p>
+        <div class="trust mt-l">
+          <span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3" stroke-linecap="round"/></svg> RBAC · HttpOnly sessions</span>
+          <span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z" stroke-linejoin="round"/></svg> UK GDPR sovereign data</span>
+        </div>
+      </div>
+
+      <!-- LOGIN CARD -->
+      <div class="widget" id="login">
+        <div class="widget-body" style="padding:30px">
+          <h3 class="h-sm">Sign in to your portal</h3>
+          <p style="color:var(--text-soft);font-size:0.92rem;margin-top:6px">Secure access for shippers, carriers and developers.</p>
+          <div class="demo-creds">
+            <div class="demo-creds-head"><span class="dot go"></span> Demo access</div>
+            <p>Email <strong>demo@ncnexpress.com</strong> · Password <strong>ncn-demo</strong></p>
+            <button type="button" class="demo-fill" data-demo-fill>Use demo credentials</button>
+          </div>
+          <form data-login-form style="margin-top:18px">
+            <div class="field"><label>Work email</label><input type="email" name="email" placeholder="you@company.com" autocomplete="username" required /></div>
+            <div class="field"><label>Password</label><input type="password" name="password" placeholder="••••••••••" autocomplete="current-password" required /></div>
+            <button type="submit" class="btn btn-primary">Sign in securely <span class="arr">→</span></button>
+          </form>
+          <div class="form-ok" data-login-ok>Signed in — opening your Command Centre…</div>
+          <p style="font-family:var(--f-mono);font-size:0.72rem;color:var(--muted);margin-top:16px;text-align:center">New client? <a href="contact.html" style="color:var(--accent)">Request portal access →</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DASHBOARD PREVIEW ============ -->
+<section class="section dark" id="dashboard" style="padding-top:clamp(40px,6vw,80px)">
+  <div class="wrap">
+    <div class="head-block center" style="margin-inline:auto">
+      <p class="eyebrow" style="justify-content:center">A look inside</p>
+      <h2 class="h-lg mt-s">The dashboard experience</h2>
+    </div>
+
+    <div class="dash mt-l" aria-label="Portal dashboard preview">
+      <div class="dash-top">
+        <div class="dots"><i></i><i></i><i></i></div>
+        <div class="dash-tag mono">NCN · Command Centre — Acme Manufacturing Ltd</div>
+      </div>
+      <div class="dash-grid">
+        <div class="dash-main">
+          <div class="dash-kpis">
+            <div class="kpi"><div class="k-num">18</div><div class="k-lab">Active loads</div></div>
+            <div class="kpi"><div class="k-num">4</div><div class="k-lab">At customs</div></div>
+            <div class="kpi"><div class="k-num">99.7%</div><div class="k-lab">On-time</div></div>
+          </div>
+          <div class="dash-h">Live consignments</div>
+          <div class="ship-row">
+            <span class="s-id">NCN7K42XQ9PD</span>
+            <span class="s-rt">Dublin → Manchester<span>FTL · curtain-sider NCN-118</span></span>
+            <span class="s-status live"><span class="dot go"></span>In transit</span>
+          </div>
+          <div class="ship-row">
+            <span class="s-id">NCN3F88MN1KT</span>
+            <span class="s-rt">Bangor → Liverpool<span>LTL · 4 pallets</span></span>
+            <span class="s-status wait"><span class="dot sig"></span>Scheduled</span>
+          </div>
+          <div class="ship-row">
+            <span class="s-id">NCN5T20WK7QF</span>
+            <span class="s-rt">Holyhead → Birmingham<span>FTL · customs hold</span></span>
+            <span class="s-status wait"><span class="dot sig"></span>At customs</span>
+          </div>
+          <div class="ship-row">
+            <span class="s-id">NCN9B17ZR4LP</span>
+            <span class="s-rt">Bangor → Leeds<span>FTL · cleared</span></span>
+            <span class="s-status done"><span class="dot ok"></span>Delivered</span>
+          </div>
+        </div>
+        <div class="dash-side">
+          <div class="dash-h">Live fleet map</div>
+          <div class="dash-mini-map">
+            <svg viewBox="0 0 300 210" preserveAspectRatio="xMidYMid meet">
+              <path class="mline" d="M40 150 H110 L150 110 H230" />
+              <path class="mline" d="M150 110 V60 H230" />
+              <path class="mline-d" d="M230 110 L260 150" />
+              <circle class="mnode-hub" cx="110" cy="150" r="6" />
+              <circle class="mnode" cx="40" cy="150" r="4" />
+              <circle class="mnode" cx="230" cy="110" r="4" />
+              <circle class="mnode" cx="230" cy="60" r="4" />
+              <circle class="mpulse" cx="150" cy="110" r="4">
+                <animate attributeName="cx" values="110;150;230" dur="3.5s" repeatCount="indefinite" />
+                <animate attributeName="cy" values="150;110;110" dur="3.5s" repeatCount="indefinite" />
+                <animate attributeName="opacity" values="0;1;0" dur="3.5s" repeatCount="indefinite" />
+              </circle>
+            </svg>
+          </div>
+          <div class="dash-h">Quick actions</div>
+          <div class="ship-row" style="border-top:none;padding-top:4px"><span class="s-id" style="color:var(--on-dark-soft)">↳</span><span class="s-rt">Download audit manifest (PDF)</span><span></span></div>
+          <div class="ship-row" style="padding:8px 0"><span class="s-id" style="color:var(--on-dark-soft)">↳</span><span class="s-rt">Request instant rate</span><span></span></div>
+          <div class="ship-row" style="padding:8px 0"><span class="s-id" style="color:var(--on-dark-soft)">↳</span><span class="s-rt">Export invoice stream (CSV)</span><span></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACCESS ROLES ============ -->
+<section class="section">
+  <div class="wrap">
+    <div class="head-block">
+      <p class="eyebrow">Dashboard experience options</p>
+      <h2 class="h-lg mt-s">Three ways into the network</h2>
+    </div>
+    <div class="portal-role mt-l">
+      <div class="role-item">
+        <div class="role-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7l9-4 9 4-9 4-9-4z" stroke-linejoin="round"/><path d="M3 7v7l9 4 9-4V7" stroke-linejoin="round"/></svg></div>
+        <div>
+          <h3 data-i18n="pt.f1">Shipper Login Portal</h3>
+          <p>Access live inventory ledgers, review automated invoicing streams, and request instant rate computations.</p>
+        </div>
+        <a href="#login" class="role-go link-arrow">Open <span class="arr">→</span></a>
+      </div>
+      <div class="role-item">
+        <div class="role-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 7h13v8H1zM14 10h4l3 3v2h-7" stroke-linejoin="round"/><circle cx="5.5" cy="17" r="1.8"/><circle cx="17.5" cy="17" r="1.8"/></svg></div>
+        <div>
+          <h3 data-i18n="pt.f2">Carrier / Driver Network Hub</h3>
+          <p>View active route dispatches, manage regional compliance logs, and instantly upload clean Proof-of-Delivery (POD) slips.</p>
+        </div>
+        <a href="#login" class="role-go link-arrow">Open <span class="arr">→</span></a>
+      </div>
+      <div class="role-item">
+        <div class="role-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 16l-4-4 4-4M16 8l4 4-4 4M13 5l-2 14" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div>
+          <h3 data-i18n="pt.f3">API Integration Suite</h3>
+          <p>Review developer guides to integrate Shopify, WooCommerce or industrial ERP engines into our automated fulfilment queues.</p>
+        </div>
+        <a href="contact.html" class="role-go link-arrow">Docs <span class="arr">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="index.html" style="color:#fff">
+          <svg class="brand-mark" viewBox="0 0 34 34" fill="none" aria-hidden="true">
+            <rect width="34" height="34" rx="9" fill="#2C66FF" />
+            <rect x="9" y="8" width="2.8" height="18" rx="1.4" fill="#fff" /><rect x="22.2" y="8" width="2.8" height="18" rx="1.4" fill="#fff" /><circle cx="14.3" cy="13.4" r="0.95" fill="#fff" /><circle cx="19.7" cy="20.6" r="0.95" fill="#fff" /><circle cx="17" cy="17" r="2.5" fill="#fff" /><path d="M18.05 15.9 A1.45 1.45 0 1 0 18.05 18.1" fill="none" stroke="#2C66FF" stroke-width="0.85" stroke-linecap="round" />
+            
+          </svg>
+          <span>NCN<sub>Express Parcels · Bangor</sub></span>
+        </a>
+        <p data-i18n="foot.tag">High-velocity logistics rooted in North Wales — connecting the A55 corridor and Irish Sea to the world economy.</p>
+      </div>
+      <div>
+        <h4 data-i18n="foot.company">Company</h4>
+        <a href="about.html" data-i18n="nav.about">About</a>
+        <a href="services.html" data-i18n="nav.services">Services</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div>
+        <h4 data-i18n="foot.platform">Platform</h4>
+        <a href="portal.html" data-i18n="nav.portal">Client Portal</a>
+        <a href="index.html#widget" data-i18n="cta.track">Track a shipment</a>
+        <a href="index.html#widget" data-i18n="cta.quote">Get a quote</a>
+      </div>
+      <div>
+        <h4 data-i18n="foot.contact">Contact</h4>
+        <a href="mailto:deliveries@ncnexpress.com">deliveries@ncnexpress.com</a>
+        <a href="tel:+441248000000">+44 (0) 1248 XXX XXX</a>
+        <a href="contact.html">Bangor, Gwynedd, LL57</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 NCN Express Parcels Limited. <span data-i18n="foot.rights">All rights reserved.</span></span>
+      <span data-i18n="foot.lang">Proudly bilingual · Yn falch o fod yn ddwyieithog</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
